@@ -50,6 +50,9 @@
   "peerDependencies": {
     "typescript": "^6"
   },
+  "overrides": {
+    "tinypool": "^2.1.2"
+  },
   "engines": {
     "bun": ">=1.2.0"
   }
